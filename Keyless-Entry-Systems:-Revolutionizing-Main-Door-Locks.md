@@ -32,7 +32,6 @@ Multiple Passwords (supports up to 50 passwords)
 Mobile app with in-built Wi-Fi connectivity
 Mechanical Keys (2 keys) for backup access
 
-https://drive.google.com/file/d/1POWNR7Owjwka7hiuKUYjKoPhtvdc6zX5/view?usp=sharing
 
 The Quad Mortise Lever Handle Digital Lock prioritizes both convenience and security. With the fingerprint scanner embedded in the handle, gaining access is as easy as grabbing it. The lock also offers an in-built doorbell, privacy mode, smart freeze, audit trail, passageway function, and emergency jump-start capabilities.
 
@@ -43,7 +42,6 @@ The QRIOUS Smart Lever Handle Digital Lock exudes style, security, and futuristi
 Mechanical Keys (5 keys) for backup access
 Mobile app compatibility
 
-https://qubadigital.com/wp-content/uploads/2022/06/QUBA11.webp
 
 With its universal opening handle equipped with a biometric fingerprint scanner, the QRIOUS Digital Lock is perfect for those seeking quick, easy, and secure entry solutions. The lock is an ideal fit for both homes and offices.
 
@@ -51,7 +49,7 @@ With its universal opening handle equipped with a biometric fingerprint scanner,
 
 Digital Rim Locks from Quba are designed to offer hassle-free access control with multiple features. Let's discover the two variants under this category:
 
-**a. QDOT 4 Way Access Digital Rim Lock**
+**a. QDOT 4-Way Access Digital Rim Lock**
 The QDOT Digital Rim Lock is a smart digital lock solution that provides four ways to operate the lock through your smartphone:
 360 Degree Finger Print Scanner (supports up to 100 fingerprints)
 RFID Card Access (supports up to 100 cards)
