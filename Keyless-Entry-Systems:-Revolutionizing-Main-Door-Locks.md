@@ -18,7 +18,7 @@ RFID Card Access (supports up to 100 cards)
 Multiple Passwords (supports up to 20 passwords)
 Mobile app with in-built Wi-Fi connectivity
 Mechanical Keys (3 keys) for backup access
-
+![](https://qubadigital.com/product/digital-door-lock-price/)
 The Quantra Digital Lock boasts several smart features like an in-built doorbell, privacy mode, smart freeze, audit trail (history logs), passageway function, dual authorization, and emergency jump start via Micro USB. The lock's versatile system management rights allow for seamless administration, with rights for admin, guest, and regular users.
 
 **b. QUAD Mortise Lever Handle 5-Way Access Digital Lock**
