@@ -5,6 +5,7 @@ In a world where technology is constantly evolving, even our everyday door locks
 **Types of Digital Locks: **
 
 Digital locks come in various forms, catering to different security needs and door types. The Quba group offers three primary types of digital locks:
+
 **1. Digital Mortise Locks**
 
 The Digital Mortise Locks from Quba are designed to provide seamless access to your main door while ensuring top-notch security. Let's explore the three variants under this category:
