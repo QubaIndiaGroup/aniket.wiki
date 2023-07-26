@@ -1,8 +1,8 @@
 **Unlocking the Future with Digital Locks**
 
-In a world where technology is constantly evolving, even our everyday door locks have not been left untouched. The advent of [digital locks](https://qubadigital.com/digital-locks/), also known as keyless entry systems, has completely transformed the way we secure our homes and offices. We will explore the different types of digital locks and take a closer look at the innovative offerings from the renowned Quba group.
+In a world where technology is constantly evolving, even our every day door locks have not been left untouched. The advent of [digital locks](https://qubadigital.com/digital-locks/), also known as keyless entry systems, has completely transformed the way we secure our homes and offices. We will explore the different types of digital locks and take a closer look at the innovative offerings from the renowned Quba group.
 
-**Types of Digital Locks: **
+**Types of Digital Locks**:
 
 Digital locks come in various forms, catering to different security needs and door types. The Quba group offers three primary types of digital locks:
 
