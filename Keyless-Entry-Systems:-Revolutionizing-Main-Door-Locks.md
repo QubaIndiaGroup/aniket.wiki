@@ -32,7 +32,7 @@ Multiple Passwords (supports up to 50 passwords)
 Mobile app with in-built Wi-Fi connectivity
 Mechanical Keys (2 keys) for backup access
 
-https://qubadigital.com/wp-content/uploads/2022/06/QUBA-12.jpg
+https://drive.google.com/file/d/1POWNR7Owjwka7hiuKUYjKoPhtvdc6zX5/view?usp=sharing
 
 The Quad Mortise Lever Handle Digital Lock prioritizes both convenience and security. With the fingerprint scanner embedded in the handle, gaining access is as easy as grabbing it. The lock also offers an in-built doorbell, privacy mode, smart freeze, audit trail, passageway function, and emergency jump-start capabilities.
 
